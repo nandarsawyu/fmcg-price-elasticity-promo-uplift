@@ -1,0 +1,9 @@
+sku,product,promo_weeks,incremental_revenue,incremental_profit,investment,uplift_pct,roi_pct
+P07,Chocolate Biscuit Bites 160g,94,99294.0,26716.0,82150.0,116.0,32.0
+P04,Chocolate Wafer Bar 6-Pack,92,96902.0,23471.0,86676.0,110.0,27.0
+P03,Milk Chocolate Bar 4-Pack,91,84612.0,17780.0,92295.0,81.0,19.0
+P08,Hazelnut Crunch Bar 5-Pack,83,48318.0,3307.0,61274.0,78.0,5.0
+P05,Chocolate Surprise Egg 3-Pack,88,47000.0,-3131.0,70954.0,63.0,-4.0
+P02,Hazelnut Chocolate Spread 750g,86,39717.0,-4007.0,56637.0,64.0,-7.0
+P01,Hazelnut Chocolate Spread 400g,75,21312.0,-11721.0,56109.0,43.0,-21.0
+P06,Praline Gift Box 16pc,88,19305.0,-12268.0,57083.0,41.0,-22.0

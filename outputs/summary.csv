@@ -1,0 +1,15 @@
+,value
+products,8
+rows,4160
+promo_weeks,697
+elasticity_mae,0.04
+most_elastic,Chocolate Biscuit Bites 160g
+most_elastic_e,-2.48
+least_elastic,Praline Gift Box 16pc
+least_elastic_e,-0.94
+avg_uplift_pct,82.0
+best_roi_product,Chocolate Biscuit Bites 160g
+best_roi,32.0
+worst_roi_product,Praline Gift Box 16pc
+worst_roi,-22.0
+feature_lift_avg,24.1
